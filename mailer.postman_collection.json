@@ -1,0 +1,48 @@
+{
+  "info": {
+    "name": "Mailer API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Signup (Ethereal test email)",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": ""
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/user/signup",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api","user","signup"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GetBill (send real email)",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"userEmail\": \"penerima@example.com\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/product/getbill",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api","product","getbill"]
+        }
+      },
+      "response": []
+    }
+  ]
+}
